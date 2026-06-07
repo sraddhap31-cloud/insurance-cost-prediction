@@ -7,7 +7,6 @@ charges using Linear Regression.
 - 1338 rows, 7 features
 - Features: age, bmi, children, sex, smoker, region
 - Target: insurance charges
-- Source: [Medical Cost Personal Dataset](https://github.com/stedy/Machine-Learning-with-R-datasets)
 
 ## 🔧 Feature Engineering
 Created `bmi_smoker` interaction feature (BMI × smoker)
